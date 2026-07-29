@@ -1,0 +1,117 @@
+class Node:
+    def __init__(self):
+        self.data = None
+        self.next = None
+
+
+# Create nodes
+n1 = Node()
+n2 = Node()
+n3 = Node()
+
+# Store data
+n1.data = 10
+n2.data = 20
+n3.data = 30
+
+# Link nodes
+n1.next = n2
+n2.next = n3
+n3.next = None
+
+# Head
+head = n1
+
+# Temporary pointer
+temp = head
+
+# Traverse
+while temp != None:
+    print(temp.data)
+    temp = temp.next
+
+
+
+
+values = [10, 20, 30, 40]
+
+class Node:
+    def __init__(self):
+        self.data = None
+        self.next = None
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+values = [10, 20, 30, 40]
+
+head = None
+temp = None
+
+for value in values:
+    new_node = Node()
+    new_node.data = value
+    new_node.next = None
+
+    if head == None:
+        head = new_node
+        temp = new_node
+    else:
+        temp.next = new_node
+        temp = new_node
+
+head
+ |
+ v
++----+------+     +----+------+     +----+------+     +----+------+
+|10  |  •---|---> |20  |  •---|---> |30  |  •---|---> |40  | None |
++----+------+     +----+------+     +----+------+     +----+------+
+
+OUTPUT :
+10
+20
+30
+40
+
+-----------------------------------------------------------------------------------------------------------------InsertionAtBegin-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+class Node:
+    def __init__(self):
+        self.data = None
+        self.next = None
+
+
+# Existing Linked List
+values = [10, 20, 30, 40]
+
+head = None
+temp = None
+
+for value in values:
+    new_node = Node()
+    new_node.data = value
+    new_node.next = None
+
+    if head == None:
+        head = new_node
+        temp = new_node
+    else:
+        temp.next = new_node
+        temp = new_node
+
+
+# Insert at Beginning
+new_node = Node()
+new_node.data = 5
+
+new_node.next = head
+head = new_node
+
+
+# Display
+temp = head
+
+while temp != None:
+    print(temp.data, end=" -> ")
+    temp = temp.next
+
+print("None")
