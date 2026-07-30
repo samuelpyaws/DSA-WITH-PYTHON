@@ -35,6 +35,17 @@ while temp != None:
 
 values = [10, 20, 30, 40]
 
+
+Step 1: Create a new node.
+
+Step 2: Store the new data.
+
+Step 3: new_node.next = head
+
+Step 4: head = new_node
+
+Step 5: Traverse and print.
+
 class Node:
     def __init__(self):
         self.data = None
